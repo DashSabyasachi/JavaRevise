@@ -15,7 +15,7 @@ public class PracticeProg {
 //		Subtract two numbers
 //		int a = 45;
 //		int b = 25;
-		System.out.println(a-b);
+//		System.out.println(a-b);
 		
 //		Multiply two numbers
 //		int a = 45;
