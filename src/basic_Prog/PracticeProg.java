@@ -18,34 +18,34 @@ public class PracticeProg {
 //		System.out.println(a-b);
 		
 //		Multiply two numbers
-		int a = 45;
-		int b = 5;
-		System.out.println(a*b);
+//		int a = 45;
+//		int b = 5;
+//		System.out.println(a*b);
 		
 //		Even/odd
-		int a = 40;
-		if (a%2 == 0) {
-			System.out.println(a + " is Even");
-		}else {
-			System.out.println(a + " is Odd");
-		}	
+//		int a = 40;
+//		if (a%2 == 0) {
+//			System.out.println(a + " is Even");
+//		}else {
+//			System.out.println(a + " is Odd");
+//		}	
 		
 //		Positive/negative
-		int a = -40;
-		if (a>0) {
-			System.out.println(a + " is a positive number");
-		}else {
-			System.out.println(a + " is a negative number");
-		}
+//		int a = -40;
+//		if (a>0) {
+//			System.out.println(a + " is a positive number");
+//		}else {
+//			System.out.println(a + " is a negative number");
+//		}
 //		
 //		Largest of two numbers
-		int a = 100;
-		int b = 40;
-		if (a > b) {
-			System.out.println(a);
-		}else {
-			System.out.println(b);
-		}
+//		int a = 100;
+//		int b = 40;
+//		if (a > b) {
+//			System.out.println(a);
+//		}else {
+//			System.out.println(b);
+//		}
 		
 //		Largest of three numbers
 		int a = 100;
