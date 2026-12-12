@@ -48,29 +48,29 @@ public class PracticeProg {
 //		}
 		
 //		Largest of three numbers
-		int a = 100;
-		int b = 400;
-		int c = 1252; 
-		int largest;
-		
-		if (a >= b && a >= c) {
-			largest = a;
-		}else if (b >= a && b >= c){
-			largest = b;
-		}
-		else {
-			largest = c;
-		}
-		System.out.println("Largest number: " + largest);
-		PracticeProg p= new PracticeProg();
-		System.out.println(p.add(12, 13));	
-	}
-	
-	 int add(int a,int b) {
-		int c=a+b;
-		return c;
-		
-	}
+//		int a = 100;
+//		int b = 400;
+//		int c = 1252; 
+//		int largest;
+//		
+//		if (a >= b && a >= c) {
+//			largest = a;
+//		}else if (b >= a && b >= c){
+//			largest = b;
+//		}
+//		else {
+//			largest = c;
+//		}
+//		System.out.println("Largest number: " + largest);
+//		PracticeProg p= new PracticeProg();
+//		System.out.println(p.add(12, 13));	
+//	}
+//	
+//	 int add(int a,int b) {
+//		int c=a+b;
+//		return c;
+//		
+//	}
 	
 	
 }
